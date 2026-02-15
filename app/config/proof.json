@@ -1,0 +1,31 @@
+{
+  "network": "Sepolia",
+  "marketAddress": "0x03Fe5E6e60323d35cD6e39703aaBE040F21E7686",
+  "collateralAddress": "0xB3dB40d64B2ADA5d69F490bf44AEE6A77cBE77F8",
+  "transactions": [
+    {
+      "label": "Mint Faucet Token",
+      "hash": "0x4428add636be8daf367ffaa9ab0bf35226152510654433802ed1640f77f7cae0"
+    },
+    {
+      "label": "Approve Market Spend",
+      "hash": "0x7ec79154cf45d56d0a2cd6201d3a2755639aac77e58a05a0d823f67e786b302b"
+    },
+    {
+      "label": "Deposit to In-App Credits",
+      "hash": "0x385882c9fd8a07fc9e8b0306243cb9a6fce1cfd6c631c5bc94429ba193888bca"
+    },
+    {
+      "label": "Create Market",
+      "hash": "0x7e935eeb336c8d36593a0462b2dada37e9efd6c148838d0d5b98517a3a4e66bd"
+    },
+    {
+      "label": "Buy YES",
+      "hash": "0xb3051545b14fa34455ac247f1ad1f26d0e1aacdb52bf25ff048628394d990f37"
+    },
+    {
+      "label": "Resolve Market",
+      "hash": "0x2a6f233079d682eff79300189484bdc978a3506debc81a9348e49231a72bea6d"
+    }
+  ]
+}
